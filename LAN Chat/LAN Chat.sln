@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32630.194
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LAN Chat", "LAN Chat\LAN Chat.csproj", "{90F71CBE-7C32-4C18-8CD3-ABE328C5374E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90F71CBE-7C32-4C18-8CD3-ABE328C5374E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90F71CBE-7C32-4C18-8CD3-ABE328C5374E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90F71CBE-7C32-4C18-8CD3-ABE328C5374E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90F71CBE-7C32-4C18-8CD3-ABE328C5374E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E09CA439-3668-418C-99CF-79A7AFE50BAB}
+	EndGlobalSection
+EndGlobal

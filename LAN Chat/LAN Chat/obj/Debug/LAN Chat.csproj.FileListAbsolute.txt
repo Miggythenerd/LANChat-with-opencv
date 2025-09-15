@@ -1,0 +1,21 @@
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\bin\Debug\LAN Chat.exe.config
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\bin\Debug\LAN Chat.exe
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\bin\Debug\LAN Chat.pdb
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.AssemblyReference.cache
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN_Chat.Form1.resources
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN_Chat.Properties.Resources.resources
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.GenerateResource.cache
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.CoreCompileInputs.cache
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN Chat.exe
+C:\Users\Marco\source\repos\LAN Chat\LAN Chat\obj\Debug\LAN Chat.pdb
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\bin\Debug\LAN Chat.exe.config
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\bin\Debug\LAN Chat.exe
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\bin\Debug\LAN Chat.pdb
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.AssemblyReference.cache
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.exe.config
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN_Chat.Form1.resources
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN_Chat.Properties.Resources.resources
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.GenerateResource.cache
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.csproj.CoreCompileInputs.cache
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.exe
+C:\Users\Miggy\Downloads\Lan-Chat-C--main\Lan-Chat-C--main\LAN Chat\LAN Chat\obj\Debug\LAN Chat.pdb
